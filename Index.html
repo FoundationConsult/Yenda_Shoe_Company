@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yenda Shoe Company</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/product-cards.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-success bg-success">
+            <a class="navbar-brand" href="#">Yenda Shoe Company</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="activities.html">Activities</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="orders.html">Orders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="communication.html">Communication</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="finance.html">Finance</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="employee.html" class="nav-link active">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+        <!--This is where the content of the specific view will be included-->
+        <div class="row">
+            <div class="product-cards-bg">
+                <div class="container">
+                    <h2 class="mb-4 text-center" style="color:#1A3C40; font-weight:700;">Our Product Packages</h2>
+                    <div class="product-cards-row">
+                        <div class="product-card">
+                            <span class="card-badge">CLASSIC</span>
+                            <img src="img/module_table_top.png" alt="Classic Brogues">
+                            <div class="card-title">Classic</div>
+                            <div class="card-items">
+                                <ul style="padding-left:18px;">
+                                    <li>Wallet</li>
+                                    <li>1 Pair of Socks</li>
+                                </ul>
+                            </div>
+                            <div class="card-price">MK80,000</div>
+                        </div>
+                        <div class="product-card">
+                            <span class="card-badge">PLUS</span>
+                            <img src="img/module_table_top.png" alt="Plus Brogues">
+                            <div class="card-title">Plus</div>
+                            <div class="card-items">
+                                <ul style="padding-left:18px;">
+                                    <li>Wallet</li>
+                                    <li>2 Pairs of Socks</li>
+                                    <li>Brush</li>
+                                    <li>Polish</li>
+                                </ul>
+                            </div>
+                            <div class="card-price">MK95,000</div>
+                        </div>
+                        <div class="product-card">
+                            <span class="card-badge">ROYAL</span>
+                            <img src="img/module_table_top.png" alt="Royal Brogues">
+                            <div class="card-title">Royal</div>
+                            <div class="card-items">
+                                <ul style="padding-left:18px;">
+                                    <li>Wallet</li>
+                                    <li>Socks</li>
+                                    <li>Polish</li>
+                                    <li>Brush</li>
+                                    <li>Watch</li>
+                                    <li>Leather Cleaner</li>
+                                </ul>
+                            </div>
+                            <div class="card-price">MK150,000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </div>
+    </main>
+
+    <!-- Welcome Modal -->
+    <div class="modal fade" id="welcomeModal" tabindex="-1" aria-labelledby="welcomeModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="text-center mb-3">
+              <h1>Welcome to Yenda Shoe Company</h1>
+                <p>Your one-stop shop for the best shoe packages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer mt-auto py-3 bg-light">
+        <div class="container">
+            <span class="text-muted">© 2023 Yenda Shoe Company. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
